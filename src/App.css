@@ -1,0 +1,23 @@
+.app-layout { display: flex; flex-direction: column; height: 100dvh; overflow: hidden; }
+.app-main {
+  flex: 1; overflow-y: auto; overscroll-behavior: contain;
+  padding: var(--space-5) var(--space-6);
+  display: flex; flex-direction: column; gap: var(--space-5);
+}
+.error-banner {
+  padding: var(--space-3) var(--space-6);
+  background: var(--color-error-highlight);
+  color: var(--color-error);
+  font-size: var(--text-sm);
+  border-bottom: 1px solid var(--color-error);
+  flex-shrink: 0;
+}
+.error-banner code { font-family: monospace; background: oklch(from var(--color-error) l c h / 0.1); padding: 1px 4px; border-radius: 3px; }
+.kpi-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: var(--space-4); }
+.charts-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--space-4); }
+@media (max-width: 900px) {
+  .charts-grid { grid-template-columns: 1fr; }
+  .kpi-grid { grid-template-columns: repeat(2, 1fr); }
+  .app-main { padding: var(--space-4); }
+}
+@media (max-width: 600px) { .kpi-grid { grid-template-columns: 1fr 1fr; } }
