@@ -5,7 +5,7 @@ Reporte ejecutivo de métricas B2B SaaS. El Jefe de Ventas lo abre en la mañana
 **Correr localmente:**
 
 ```bash
-git clone https://github.com/TU_USUARIO/saas-dashboard.git
+git clone https://github.com/hardezer/saas-dashboard.git
 cd saas-dashboard
 npm install
 cp tu-archivo.json public/metrics.json
